@@ -20,7 +20,7 @@ nav_order: 3
 
   However, it is not always the case that
   such teaching materials are available to the public. We therefore
-  ask to inform [The GAP Group](mailto:support@gap-system.org)
+  ask you to inform [The GAP Group](mailto:support@gap-system.org)
   if you have such material and are willing to share it with others.
 
   At present we can point to the following material.
@@ -44,13 +44,13 @@ nav_order: 3
   - ["Computer Algebra"](http://lib.brsu.by/sites/default/files/books/%D0%9A%D0%BE%D0%BC%D0%BF%D1%8C%D1%8E%D1%82%D0%B5%D1%80%D0%BD%D0%B0%D1%8F%20%D0%B0%D0%BB%D0%B3%D0%B5%D0%B1%D1%80%D0%B0_2.pdf) - teaching material in Russian by D. V. Gritsuk and A. A. Trofimuk (Brest State A. S. Pushkin University, Belarus, 2018).
   - M. D'Anna, V. Micale and [P. A. García Sánchez](https://www.ugr.es/~pedro) gave the course
     "Semigruppi numerici e applicazioni" at the Scuola Superiore di Catania, during the academic year 2016-17, 
-    where GAP was used. They gave an introduction to NumericalSgps and GUAVA packages.
+    where GAP was used. They gave an introduction to the NumericalSgps and GUAVA packages.
     [This repository](https://github.com/pedritomelenas/SSC-Semigroups) contains a 
     [live tutorial of NumericalSgps](https://pedritomelenas.github.io/SSC-Semigroups/Live/gap-numericalsgps-thebelab.html)
     using [Thebe](https://github.com/executablebooks/thebe).
   - The book ["Numerical Semigroups and Applications"](https://www.springer.com/gp/book/9783319823256)
     by Abdallah Assi and [Pedro A. García Sánchez](https://www.ugr.es/~pedro) (Springer, 2016) contains
-    many examples and tutorials with the NumericalsSps GAP package.
+    many examples and tutorials with the NumericalSgps GAP package.
   - Teaching material in Spanish by Leandro Vendramin:
     - [Una introducción al álgebra con GAP](http://mate.dm.uba.ar/~lvendram/lectures/GAP.pdf) (2016).
   - A lab manual
@@ -76,7 +76,7 @@ nav_order: 3
   - [Lectures and Workshops](http://www.maths.uwa.edu.au/~alice/KL) on Groups, Applications, and
     GAP by  
     [Alice Niemeyer](http://www.maths.uwa.edu.au/~alice),
-    held in September  2004 at the University of Malaya at Kuala Lumpur. 
+    held in September  2004 at the University of Malaya in Kuala Lumpur. 
     The course describes applications of GAP
     to counting and randomised algorithms.
   - An online workshop
@@ -88,7 +88,7 @@ nav_order: 3
   - A course
     [Mathematics&nbsp;3530](https://web.archive.org/web/20100728031334/http://www.ux1.eiu.edu/~cfdmb/gap/index.html) - Abstract Algebra,
     given in Fall 2003 at
-    [ Eastern&nbsp;Illinios&nbsp;University](http://www.eiu.edu/)
+    [Eastern&nbsp;Illinois&nbsp;University](http://www.eiu.edu/)
     by {% include namelink.html name="Duane Broline" %}.
   - An online workshop
     [Abstract&nbsp;Algebra&nbsp;with&nbsp;GAP](http://euler.slu.edu/GrantWebPages/PREP06AlgebraGap/index.html)
@@ -117,8 +117,8 @@ nav_order: 3
   - Teaching material in French:
     Calculs en théorie des groupes et introduction au langage GAP,
     Journées  mathématiques  X-UPS  2000,  "groupes  finis", 71--94,
-    Éditions de l'école Polytechnique.
-    [dvi](https://webusers.imj-prg.fr/~jean.michel/papiers/xups.dvi).
+    Éditions de l'École Polytechnique.
+    [dvi](https://webusers.imj-prg.fr/~jean.michel/papiers/xups.dvi)
     by [Jean&nbsp;Michel](https://webusers.imj-prg.fr/~jean.michel/).
   - Information on usage of CommSemi and other semigroups functionality
     in GAP can be found in "Tutorial - Computing with
@@ -133,22 +133,22 @@ nav_order: 3
     [ITC&nbsp;manual]({{ site.docsurl }}/pkg/itc/htm/chapters.htm).
 
 Other examples of use of GAP in teaching include: 
-- [Material, in Portugese, for a Mini-Course about GAP](https://web.archive.org/web/20230204205117/http://pet.mat.unb.br/pub/Minicurso_de_GAP.pdf),
+- [Material, in Portuguese, for a Mini-Course about GAP](https://web.archive.org/web/20230204205117/http://pet.mat.unb.br/pub/Minicurso_de_GAP.pdf),
 by Ayrton Anjos Teixeira from 2022
 - [GAP exercises](https://github.com/MWhybrow92/Permutation-Groups) for the
 Theory of permutation groups course by [Madeleine Whybrow](https://madeleinewhybrow.wordpress.com/)
 (University of Primorska, Slovenia) since 2019.
 - Some applications of the course "Representations of finite groups" by Fernando Fantino
 (Universidad Nacional de Córdoba, Argentina) since 2019.
-- Two courses in Computational group theory
+- Two courses in computational group theory
 ([MTH4141](https://www3.monash.edu/pubs/2019handbooks/units/MTH4141.html) and
 [MTH5141](https://www3.monash.edu/pubs/2019handbooks/units/MTH5141.html)) by
 [Heiko Dietrich](http://users.monash.edu/~heikod/) (Monash University, Australia)
 - In a pedagogical research project in 2018, C. Alonso González, R. Guerrero Francés, M. A. Navarro Pérez, 
-V. Ortiz Sotomayor and X. Soler Escrivà, (Universitat d’Alacant and Universitat Politècnica de València, Spain) 
-studied the use of GAP in courses on Group Theory and Coding Theory. The results of the study where published
+V. Ortiz Sotomayor and X. Soler Escrivà (Universitat d’Alacant and Universitat Politècnica de València, Spain) 
+studied the use of GAP in courses on Group Theory and Coding Theory. The results of the study were published
 [here](https://rua.ua.es/dspace/bitstream/10045/101711/1/Memories-Xarxes-I3CE-2018-19-141.pdf)
-(see also an extended version included into the [whole volume](http://rua.ua.es/dspace/handle/10045/98732)).
+(see also an extended version included in the [whole volume](http://rua.ua.es/dspace/handle/10045/98732)).
 - [Computeralgebra Praktikum I & II (Mathematical programming exercises)](https://www.algebra.mathematik.uni-siegen.de/barakat/teaching/W19/PraktikumCA/)
 and exercises for the courses Algebra, Algorithmic Algebra, and Commutative Algebra by 
 [Mohamed Barakat](https://www.algebra.mathematik.uni-siegen.de/barakat/) (University of Siegen, Germany) 

@@ -18,11 +18,11 @@ GAP has a kernel written in C. It implements
 - the GAP language,
 - an interactive environment for developing and using GAP programs,
 - memory management, and
-- fast versions of time critical operations for various data types.
+- fast versions of time-critical operations for various data types.
 
 All the remaining functions of the library are written in the
 GAP language. Packages are mainly written in the
-GAP language, but some also involve standalones. Some
+GAP language, but some also involve standalone programs. Some
 packages provide links to other systems.
 
 
@@ -37,7 +37,7 @@ packages provide links to other systems.
 We acknowledge with gratitude the support of the development of
 GAP ...
 
-- by the German Research Council (DFG) Collaborative Research Center TRR 195
+- by the German Research Foundation (DFG) Collaborative Research Center TRR 195
     "Symbolic Tools in Mathematics and their Application",
 - by the EU Horizon 2020 European Research Infrastructure project
     676541 "OpenDreamKit: Open Digital Research Environment Toolkit
@@ -67,7 +67,7 @@ GAP ...
     ERBCHRXCT930418 "Computational Group Theory",
 - by the Engineering and Physical Sciences Research Council Grant
     GR/L21013,
-- by the Leverhulme trust grant F/268/Q,
+- by the Leverhulme Trust grant F/268/Q,
 - by the British Council and the Deutscher Akademischer Austauschdienst
     under the ARC programme,
 - and by the European Union's Esprit OpenMath project.

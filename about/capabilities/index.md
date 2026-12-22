@@ -38,7 +38,7 @@ permalink: /capabilities/
       better methods being chosen later on.
 - An {% include ref.html label="Main Loop and Break Loop" text="interactive environment" %}
   that supports in particular
-  - {% include ref.html label="Line Editing" text="line editing" %}
+  - {% include ref.html label="Line Editing" text="line editing" %},
       e.g. tab completion,
   - {% include ref.html label="Break Loops" text="break loops" %}
       for debugging,

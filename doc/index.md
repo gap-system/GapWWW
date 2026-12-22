@@ -4,21 +4,21 @@ layout: default_with_title
 nav_order: 5
 ---
 
-  There is a lot of written material telling about the functionality
+  There is a lot of written material about the functionality
   and use of GAP, providing information about algorithmic
-  background and giving hints for writing own GAP code.
+  background and giving hints for writing your own GAP code.
   If it does not answer your question, see
   [Help & Community]({{ site.baseurl }}/contact/).
 
 - ### Manuals
   - The [Tutorial]({{ site.docsurl }}/doc/tut/chap0_mj.html) ([PDF]({{ site.docsurl }}/doc/tut/manual.pdf))
-    gives a first introduction to the system
+    gives a first introduction to the system.
   - The [Reference Manual]({{ site.docsurl }}/doc/ref/chap0_mj.html) ([PDF]({{ site.docsurl }}/doc/ref/manual.pdf))
-    with complete descriptions of all library functions and examples of
+    contains complete descriptions of all library functions and examples of
     their use.
   - The [CHANGES.md](https://github.com/gap-system/gap/blob/master/CHANGES.md)
-    file describes most essential changes between all GAP releases.
-  - Each GAP package has its individual manual which you can
+    file describes the most important changes between all GAP releases.
+  - Each GAP package has its own manual, which you can
     access through the list of [packages]({{ site.baseurl }}/packages/).
 
 - ### [Learning & Teaching]({{ site.baseurl }}/learn/)

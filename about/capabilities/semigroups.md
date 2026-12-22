@@ -24,12 +24,12 @@ These include
 - a package
   [XMod](https://gap-packages.github.io/xmod/) for crossed modules and cat-1 groups,
 - a package
-  [GPD](https://gap-packages.github.io/groupoids/)
+  [groupoids](https://gap-packages.github.io/groupoids/)
   for computation of finite groupoids,
 - a package
   [Loops](https://gap-packages.github.io/loops/) for various types of loops,
 - a package
-  [Semigroups](https://semigroups.github.io/Semigroups) (former Citrus)
+  [Semigroups](https://semigroups.github.io/Semigroups) (formerly Citrus)
   for computing with semigroups of transformations and partial permutations,
   or subsemigroups of regular Rees 0-matrix semigroups, and also with
   free inverse semigroups,

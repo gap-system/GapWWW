@@ -33,10 +33,10 @@ For more details about `gap.ini` and `gaprc` files see the section
 {% include ref.html label="The gap.ini and gaprc files" text="The&nbsp;gap.ini&nbsp;and&nbsp;gaprc&nbsp;files" %}
 from the GAP Reference Manual.
 
-In former GAP releases prior to GAP 4.5
-a filed called `.gaprc` was used for customisations. If you
+In GAP releases prior to GAP 4.5,
+a file called `.gaprc` was used for customisations. If you
 have used the `.gaprc` file, see the section
-{% include ref.html label="The former .gaprc file" text="The&nbsp;former&nbsp;.gaprc&nbsp;file" %}.
+{% include ref.html label="The former .gaprc file" text="The&nbsp;former&nbsp;.gaprc&nbsp;file" %}
 from the GAP Reference Manual for the transitional arrangements.
 
 <!-- ================================================================================== -->
@@ -124,7 +124,7 @@ If so, it will be launched and you will
 see its welcome message. Now you are able to work just as usual, but
 in case of a broken connection your session will not be closed, and your
 computations  will  be  continued while you are not connected.
-When you will connect to the server next time, enter `screen -r`
+When you connect to the server next time, enter `screen -r`
 to  restore  your  session. To detach your session again (i.e. move it
 into  background) press Ctrl-A and then D (and you will see the normal
 command  line  prompt  of  your  UNIX  system)  or  simply  close the
@@ -133,9 +133,9 @@ example, type `man screen`).
 
 <!-- ================================================================================== -->
 
-### Can I convert a file obtained from the GAP LogTo command into a Latex file?
+### Can I convert a file obtained from the GAP LogTo command into a LaTeX file?
 
-David Joyner ( wdj@usna.edu) announced in the  GAP
+David Joyner (wdj@usna.edu) announced in the  GAP
 Forum that he ...
 > ... has  written a very simple python program which takes a file
 > obtained from the GAP `LogTo` command and converts into a
@@ -143,7 +143,7 @@ Forum that he ...
 > You must have the python binary installed in `/usr/bin`
 > (on a linux/unix setup). However, if you have the windows version
 > of python then it presumably works with some editing. The file
-> with an example in on David Joyner's webpage
+> with an example is on David Joyner's webpage
 > <a href="https://web.archive.org/web/20110709161231/http://www.usna.edu/Users/math/wdj/gap/">GAP&nbsp;Stuff</a>,
 > if you are interested.
 
@@ -162,7 +162,7 @@ the random seed to a standard value before each test, using `RANDOM_SEED(1)`.
 free memory and can take significant time. To standardise when this happens,
 run ```GASMAN("collect")``` before each test.
 3. The granularity of the underlying OS timing function being used is at
-best 1ms, sometimes courser,  so a test which takes 0,1 or 2 ms per run could
+best 1ms, sometimes coarser, so a test which takes 0, 1 or 2 ms per run could
 represent a calculation that takes about 1ms and may cross anywhere between 0
 and 2 clock ticks without more than a small variation in how long it takes.
 3. The method cache. The GAP method selection system caches the last few
@@ -172,7 +172,7 @@ considerable.
 workspace are in CPU cache when the test starts, this will save some time.
 
 Also note that accessing, especially updating, global
-variables is significantly slower than local ones.
+variables is significantly slower than accessing local ones.
 
 
 <!-- %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%% -->
@@ -207,7 +207,7 @@ variants:
 <dt><tt>cannot extend the workspace any more</tt></dt>
 <dd>
 You have hit a hard limit of how much memory is available. This could be due
-to physical memory in the machine, the operating system used, or the way how
+to physical memory in the machine, the operating system used, or the way
 GAP was compiled (32 bit versus 64 bit). If you need lots of
 memory (and have it physically in the machine) you should run a 64 bit
 binary of GAP (which might require using a 64 bit version of the operating
@@ -216,7 +216,7 @@ system as well).
 <dt><tt>exceeded the permitted memory (-o command line option)</tt></dt>
 <dd>
 This (far more frequent) error is a safety device to stop GAP from
-allocating so much memory to bring a machine (probably used for other tasks
+allocating so much memory as to bring a machine (probably used for other tasks
 or by other users as well) to its knees. (A typical situation of this might
 be if GAP cannot do better at some task
 than enumerating all elements of a
@@ -236,12 +236,12 @@ detail.
 
 Assuming that neither of these fixes is available (your job is using all the
 physical memory you can have), it often is possible to recast the task in
-a different way to get the result more efficiently:
+a different way to get the result more efficiently.
 A few approaches for this are:
 
   - Is there a better representation? Typically PcGroups (only possible for
-    solvable groups) are more efficient than permutation groups are more
-    efficient than matrix groups are more efficient than Fp groups. Use
+    solvable groups) are more efficient than permutation groups, which are more
+    efficient than matrix groups, which are more efficient than Fp groups. Use
     `IsomorphismPermGroup` (or similar) to transfer the calculation
     into a group in a better representation.
   - Is there another operation (probably not as general as the one you are
@@ -249,10 +249,10 @@ A few approaches for this are:
     to search for *p*-subgroups inside a Sylow subgroup.)
   - Is there information you have about the object that GAP
     will have to find out? Good candidates are the size of a group (use
-    `SetSize` or solvability (use `SetIsSolvableGroup`).
+    `SetSize`) or solvability (use `SetIsSolvableGroup`).
   - Is the amount of data produced by the calculation feasible for the
     machine you are using?
-  - Does your computation use mutable lists when
+  - <a id="immutable"></a>Does your computation use mutable lists when
     immutable lists might be better?
 
     In some cases, this can slow down your computation so much
@@ -301,7 +301,7 @@ A few approaches for this are:
     [ "IS_SSORT_LIST", "IsFinite", "IsSmallList", "IsSortedList", "IsDuplicateFree" ]
     ```
 
-    This example point to an important consequence: lookup in `b` is much faster
+    This example points to an important consequence: lookup in `b` is much faster
     than searching in `a`, since, as `b` is known to be sorted, binary search is used
     for the lookup.
 
@@ -313,14 +313,14 @@ GAP currently translates essentially every calculation with matrix
 groups to an isomorphic permutation group. Two possible bottlenecks are:
 
 1. Intermediate results might get transferred back to matrix form and
-are immediately converted again in a permutation: Because of this it
+are immediately converted back into a permutation. Because of this it
 is often quicker to work in the isomorphic permutation group  (obtained
 via `IsomorphismPermGroup`, see the section
 '{% include ref.html label="Computing a Permutation Representation" %}'
 of the  GAP reference manual) and only to translate the final
 result back to matrix form, using the same homomorphism.
 2. GAP finds a permutation representation by acting on a set of  vectors.
-There is no optimal heuristics for choosing these vectors (a
+There is no optimal heuristic for choosing these vectors (a
 necessary condition for faithfulness is that the vectors comprise a
 basis, but there are many choices).
 Note that `IsomorphismPermGroup`  for matrix groups internally already uses
@@ -344,7 +344,7 @@ In addition to the list of frequently asked questions on computing with GAP give
 - David Joyner is collecting a list of frequently asked questions about
   [Constructions](https://yetanothermathblog.com/the-toric-package-for-gap/how-do-i-construct-in-gap/) of various mathematical objects in GAP
   with fully worked out GAP code answering them. This
-  collection is specially recommended for newcomers to the system .
+  collection is especially recommended for newcomers to the system.
 - {% include namelink.html name="Alexander Hulpke" %} has collected user
   questions (mostly from the GAP Forum) about mathematical applications of GAP
   together with the corresponding answers. See [Some GAP Questions](https://www.math.colostate.edu/~hulpke/GAPQA/) on his home page.
@@ -364,7 +364,7 @@ will be the permutation `p1*p2` given by applying `p1` followed by `p2`.
 In fact, this essentially works the other way round. GAP first defines
 elements, such as permutations, matrices or words in abstract
 generators, with their operations such as multiplication and inverse,
-then it allows you to define groups of such objects, using the objects
+then it allows you to define groups of such objects, using the objects'
 multiplication as the group operation.
 
 All the many algorithms, implemented in GAP for the
@@ -378,14 +378,14 @@ symbol `*` for the group multiplication.
 If you can write down permutations or matrix generators, you can use them
 directly. (Note, however, that GAP will internally compute
 a faithful permutation representation to work with matrix groups anyhow.
-However, see below for an example that you should be aware of this,
+See below for an example of why you should be aware of this,
 because it can be **dangerous**.)
 
 A group given by a finite presentation can be input as a quotient of a
 free group. If larger calculations are to be done, it is worthwhile (if it
 is possible) to either convert it to a PC group (using for example
 `SolvableQuotient` --
-Note, that even if the presentation is polycyclic, GAP will
+note that even if the presentation is polycyclic, GAP will
 not use methods for polycyclic groups, unless the group is also represented
 as a PC group) or to a permutation group.
 
@@ -417,8 +417,8 @@ exceeded the permitted memory
 brk> quit;
 ```
 
-Frank  Lübeck explained  what  happened: First  you  can get  the
-number characters of given degree  much easier, using that the group
+Frank  Lübeck explained  what  happened: First, you can get the
+number of characters of each given degree much more easily, using that the group
 `n` is solvable, its order being divisible by only two primes.
 
 ```gap
@@ -549,7 +549,7 @@ gap> Size(s);
 GAP's group constructors will generally, and by default, construct a
 group of the specified isomorphism  type, in  whatever form  is most
 efficient for computation. No specific nomenclature  for the elements
-if guaranteed.
+is guaranteed.
 
 So
 ```gap
@@ -587,7 +587,7 @@ Here  we construct  the group  Q<sub>8</sub> that  you were  expecting,
 list its elements and, in the last line, demonstrate an isomorphism between
 the library group SmallGroup(8,4) and the group of quaternions.
 
-Using this group g, we can, for instance print the normal subgroups
+Using this group g, we can, for instance, print the normal subgroups:
 
 ```gap
 gap> Print(NormalSubgroups(g),"\n");;
@@ -616,7 +616,7 @@ you ask for the Elements of a subgroup or coset, you will get what you want.
 For instance, when you say you want the generating elements for a particular
 subgroup of Q<sub>8</sub>, in what form do you want them? The standard
 representation (because it's the best for computing), is as words in
-what are called polycylic
+what are called polycyclic
 generators. If you would prefer permutations, you can specify this when
 constructing the group.
 
@@ -794,7 +794,7 @@ to be feasible.
 In this case it is likely that you are only interested in certain types of
 subgroups. Try to use the restricting conditions to reduce the calculation
 (for example *p*-subgroups can be found inside a Sylow subgroup).
-GAP commands that might come useful to obtain specific
+GAP commands that might be useful to obtain specific
 subgroups are for example
 {% include ref.html label="NormalSubgroups" text="`NormalSubgroups`" %},
 {% include ref.html label="SylowSubgroup" text="`SylowSubgroup`" %},
@@ -836,7 +836,7 @@ A joker fits together with a "normal" card if one of the three symbols
 of the latter is the joker's, e.g. the (blue) joker fits together
 with (blue, triangle, 4). Two jokers never fit together.
 
-Although this may look a bit complicate, formulating it in the
+Although this may look a bit complicated, formulating it in the
 GAP language is quite easy. For constructing the graph
 we use the GAP package
 [GRAPE](https://gap-packages.github.io/grape) by Leonard Soicher:
@@ -933,7 +933,7 @@ gap> H := TransitiveGroup(12,TransitiveIdentification(G2));
 [S(4)3]S(3)=S(4)wrS(3)
 gap> Size(H); # A check.
 82944
-gap> 6*24^3; # dito.
+gap> 6*24^3; # ditto.
 82944
 gap> W := WreathProduct(Group((1,2),(1,2,3,4)),Group((1,2),(1,2,3)));
 <permutation group of size 82944 with 8 generators>
@@ -993,7 +993,7 @@ external C programs, and it is only possible to use it under Unix or Linux."
 
 However in a further [letter](https://www.gap-system.org/ForumArchive2/2004/000926.html) Dima Pasechnik added:
 
-> In Fact  "cohomolo" also runs seemingly OK on Windows with Cygwin
+> In fact  "cohomolo" also runs seemingly OK on Windows with Cygwin
 ([https://www.cygwin.com](https://www.cygwin.com)).
 Note however that there are a couple of very minor changes in the installation
 procedure of the package.
@@ -1027,9 +1027,10 @@ corresponding times were 6 and 80 seconds respectively).
 
 <!-- ================================================================================== -->
 
-### How can one use GAP to check that given presentation is a nilpotent group of class 2 or not?
+### How can one use GAP to check whether a given presentation defines a nilpotent group of class 2?
+{: #how-can-one-use-gap-to-check-that-given-presentation-is-a-nilpotent-group-of-class-2-or-not}
 
-Is it possible using GAP to check that a given presentation defines a nilpotent group of class 2 or not?
+Is it possible using GAP to check whether a given presentation defines a nilpotent group of class 2?
 
 For example $G= \langle a,b,c \mid a^{p^5}, b^{p^3}, c^{p^2},[a,b]=a^{p^3}, [a,c]=c^p, [b,c]=b^{p^2} \rangle $ where $p$ is a prime.
 
@@ -1107,7 +1108,7 @@ In a second letter Derek Holt recommends:
 > algorithm.
 >
 > This process is described and illustrated in Example 4 (p. 13) of the KBMAG
-> manual. I have successfully verifed that your group below is nilpotent of
+> manual. I have successfully verified that your group below is nilpotent of
 > order $p^{10}$ for $p=2,3,5,7,11,13,17,$ and I am trying to do $19$.
 >
 > Of course, since these groups are (apparently) finite, you could try
@@ -1144,7 +1145,7 @@ In a second letter Derek Holt recommends:
 > If successful it will halt with a confluent presentation containing the
 > relations of the power-commutator presentation of the computed maximal
 > nilpotent quotient. You have then proved that these relations hold in
-> the group itself (not just in the nilptent quotient), so you have proved
+> the group itself (not just in the nilpotent quotient), so you have proved
 > that the group is nilpotent.  This consists of 65 reduction equations
 > (or $62$ when $p=2$).
 >
@@ -1169,7 +1170,7 @@ In a second letter Derek Holt recommends:
 
 In a final letter  Charles Wright  gave  an elegant proof  'by hand' that in
 fact all the groups for arbitrary primes  are of nilpotency class $2$ and order at
-most $p^10$, a proof, the clues for which can perhaps be obtained from the
+most $p^{10}$, a proof, the clues for which can perhaps be obtained from the
 results of the GAP computations (which of course can be applied in
 similar form also to other presentations). He writes:
 
@@ -1177,7 +1178,7 @@ similar form also to other presentations). He writes:
 If all you want to show is that this particular example is class $2$ of
 order (at most) $p^{10}$, though, it's easy to do it by hand.
 
-We're given that $a^b = a^{1+p^3}$,$ c^a = c^{1-p}$ and $b^c = b^{1+p^2}$.
+We're given that $a^b = a^{1+p^3}$, $c^a = c^{1-p}$ and $b^c = b^{1+p^2}$.
 
 Hence, $(a^{p^3})^b = (a^b)^{p^3} = a^{(1+p^3)p^3} = a^{p^3}$ and
 
@@ -1206,19 +1207,19 @@ the reader.
 
 ### How do I use GAP to "identify" a given group?
 
-One of the most frequent requests that comes up is for  to
+One of the most frequent requests that comes up is for GAP to
 "identify" a given group. While some functionality for this exists, the
 problem is basically what "identify" means, or what a user expects from
 identification:
 
 1. For tiny orders (say up to 15), there are few groups up to isomorphism, and
-each of the groups has a "natural" name. Furthermore many these names belong
-into series (symmetric groups, dihedral groups, cyclic groups) and the
+each of the groups has a "natural" name. Furthermore many of these names belong
+to series (symmetric groups, dihedral groups, cyclic groups) and the
 remaining groups are in obvious ways (direct product or possibly semidirect
 product) composed from groups named this way.
 2. This clean situation breaks down quickly once the order increases: for
 example there are
-- up to isomorphism - 14 groups of order 16, 231 of order 96 and over 10
+(up to isomorphism) 14 groups of order 16, 231 of order 96 and over 10
 million of order 512. This rapid growth goes beyond any general "naming"
 or "composition" scheme.
 3. A decomposition as semidirect, subdirect or central product is not uniquely
@@ -1226,7 +1227,7 @@ defined without some further information, which can be rather extensive to
 write down.
 4. Even if one might hope that a particular group would be composable in a nice
 way, this does not lead to an "obvious" description, for example the same
-group of order 16 could be described for example as a semidirekt product of
+group of order 16 could be described as a semidirect product of
 $D_8$ with a cyclic group of order 2 (i.e.
 $D_8:C_2$), or as semidirect product of $Q_8$ with
 a cyclic group of order 2 ($Q_8:C_2$), or as
@@ -1235,18 +1236,18 @@ the last name could be given to 4 nonisomorphic groups). In the context of
 matrix groups in characteristic 2, $S_3$ is better called
 $SL_2(2)$, and so on.
 5. There are libraries of different classes of groups (e.g. small order up to
-isomorphism, or transitive subgroup of $S_n$ (for small n) up to
-conjugacy); these libraries typically allow to identify a given group, but
+isomorphism, or transitive subgroups of $S_n$ (for small n) up to
+conjugacy); these libraries typically allow one to identify a given group, but
 the identification is just like the library call number of a book and gives
-little information about the group, it is mainly of use to allow recreation
-of the group with the identification number given as only information.
+little information about the group; it is mainly of use to allow recreation
+of the group from the identification number alone.
 
 With these caveats, the following functions exist to identify groups and
 give them a name:
 
 `StructureDescription`
 returns a string describing the
-isomorphism type of a group . This string is produced recursively,
+isomorphism type of a group. This string is produced recursively,
 trying to decompose groups as direct or semidirect products. The resulting
 string does **not** identify isomorphism types, nor is it necessarily
 the most "natural" description of a group.
@@ -1258,15 +1259,14 @@ gap> StructureDescription(g);
 ```
 
 ### Group Libraries
- contains extensive libraries of "small" groups and many of these
-libraries allow identificatuion of a group therein. The associated library
+GAP contains extensive libraries of "small" groups and many of these
+libraries allow identification of a group therein. The associated library
 group then often comes with a name that might be appropriate.
 
 #### Small Groups
 The small groups library contains - amongst others - all groups of order
- up to 1000, except 512. For such a group `IdGroup` returns a list
- such that the group is isomorphic to
-`SmallGroup()`.
+up to 2000, except 1024. For such a group `IdGroup` returns a list `[n, i]`
+such that the group is isomorphic to `SmallGroup(n, i)`.
 
 ```gap
 gap> g:=Group((1,2,3),(2,3,4));;
@@ -1278,9 +1278,9 @@ gap> SmallGroup(12,3);
 
 #### Transitive Groups
  The transitive groups library contains transitive subgroups of $S_n$ of
-degree  at most 31 up to $S_n$ conjugacy. For such a group of degree n,
-`TransitiveIdentification` returns a number , such that the
-group is conjugate in $S_n$ to `TransitiveGroup()`.
+degree at most 48 (degrees 32 and 48 need a separate download) up to $S_n$ conjugacy. For such a group of degree n,
+`TransitiveIdentification` returns a number `i`, such that the
+group is conjugate in $S_n$ to `TransitiveGroup(n, i)`.
 
 ```gap
 gap> g:=Group((1,2,3),(2,3,4));;
@@ -1294,9 +1294,9 @@ A4
  The primitive groups library contains primitive subgroups of $S_n$ (i.e. the
 group is transitive and affords no nontrivial G-invariant partition of
 the points) of
-degree  at most 1000 up to $S_n$ conjugacy. For such a group of degree n,
-`PrimitiveIdentification` returns a number , such that the
-group is conjugate in $S_n$ to `PrimitiveGroup()`.
+degree less than 8192 up to $S_n$ conjugacy. For such a group of degree n,
+`PrimitiveIdentification` returns a number `i`, such that the
+group is conjugate in $S_n$ to `PrimitiveGroup(n, i)`.
 
 ```gap
 gap> g:=Group((1,2,3),(2,3,4));;
@@ -1318,7 +1318,7 @@ otherwise).
 
 In GAP, this is achieved by the command
 `IsomorphismTypeInfoFiniteSimpleGroup`: For a finite simple group, it
-returns a record, containing information about the groups structure, as well
+returns a record, containing information about the group's structure, as well
 as some name.
 
 ```gap
@@ -1391,7 +1391,8 @@ each of which is described in the appropriate manual.
 ## Programming GAP
 <!-- ================================================================================== -->
 
-### Can I call GAP functions from another programme?
+### Can I call GAP functions from another program?
+{: #can-i-call-gap-functions-from-another-programme}
 
 What you can do is to run  GAP in a child process and communicate with
 it using  pipes, pseudo-ttys,  UNIX FIFOs or  some similar  device. We
@@ -1404,7 +1405,7 @@ embed individual functions by themselves, and the first call to this
 library still has to invoke the full GAP start-up sequence.
 
 Alternatively, there are a number of ways of running GAP as a server
-process and calling it from C of C++ programs. See the
+process and calling it from C or C++ programs. See the
 [SCSCP package](https://gap-packages.github.io/scscp/) for the GAP side.
 There are several C and C++ libraries that implement the client side.
 
@@ -1429,24 +1430,24 @@ other useful features:
 
 - [jEdit](http://www.jedit.org/) (exact configuration to be documented soon)
 
-- [Kate](https://kate-editor.org/) (out-of-box)
+- [Kate](https://kate-editor.org/) (out of the box)
 
-- [Notepad++](https://notepad-plus-plus.org/) for Windows, using
+- [Notepad++](https://notepad-plus-plus.org/) for Windows, using this
   [syntax highlighting module](http://dev.quendi.de/gap/gap.xml)
-  by {% include namelink.html name="Max Horn" %}). To install, download the
+  by {% include namelink.html name="Max Horn" %}. To install, download the file
   [gap.xml](http://dev.quendi.de/gap/gap.xml), then select
   "Define your language..." from the "Language" menu in Notepad++.
   In the resulting dialog, click the "Import..." button.
-  This opens a file selector dialog, with which you should point to
+  This opens a file selector dialog, in which you should select
   the gap.xml file. After that close the "User Defined Language" dialog.
 
-- [PsPAD](https://www.pspad.com/) for Windows (out-of-box; see also the alternative
+- [PsPAD](https://www.pspad.com/) for Windows (out of the box; see also the alternative
   [GAP.INI](https://gist.github.com/olexandr-konovalov/68cea8bd9332a06e08b1#file-gap-ini)
   file by {% include namelink.html name="Olexandr Konovalov" %})
 
-- [Smultron](https://www.peterborgapps.com/smultron/) for macOS, using
+- [Smultron](https://www.peterborgapps.com/smultron/) for macOS, using this
   [syntax highlighting module](https://gist.github.com/olexandr-konovalov/9a71271870728a448982#file-gap-plist)
-  by {% include namelink.html name="Olexandr Konovalov" %})
+  by {% include namelink.html name="Olexandr Konovalov" %}
 
 - [vim](https://www.vim.org/)
   (see {% include ref.html label="Editor Support" %}
@@ -1454,7 +1455,7 @@ other useful features:
 
 - [Visual Studio Code](https://code.visualstudio.com/) for Linux, Windows, macOS,
   using the [GAP syntax highlighting extension](https://marketplace.visualstudio.com/items?itemName=gap.gap)
-  by {% include namelink.html name="Chris Jefferson" %})
+  by {% include namelink.html name="Chris Jefferson" %}
 
 
 You can call  GAP files anything you  like, although we

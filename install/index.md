@@ -13,7 +13,7 @@ For an overview of changes see the
 There are several ways to install GAP:
 
 - <a href="linux">Linux</a> and other Unix-like operating systems
-- <a href="mac">MacOS</a>
+- <a href="mac">macOS</a>
 - <a href="windows">Windows</a>
 
 More detailed instructions can be found in [INSTALL.md](https://github.com/gap-system/gap/blob/v{{site.data.release.version}}/INSTALL.md).
@@ -38,8 +38,8 @@ would like to be installed or any questions you might have
 
 ### Getting Started
 
-If you followed all instruction steps you can test you installation as described below.
-If it works and you are new to GAP you may try to start reading and
+If you followed all the instructions, you can test your installation as described below.
+If it works and you are new to GAP, you may try to start reading and
 trying the examples in the first chapters of the <a
 href="{{ site.docsurl }}/doc/tut/chap0_mj.html">Tutorial</a>
 [<a href="{{ site.docsurl }}/doc/tut/manual.pdf">PDF version</a>].
@@ -52,7 +52,7 @@ from inside GAP.
 For a quick test of your installation you may start GAP.
 Normally, you will see a GAP&nbsp;4 banner and the information about loaded
 components and packages. This information may vary depending
-on  your installation.  For  example,  for  the complete installation of
+on  your installation.  For  example,  for  the complete installation of the
 latest versions of all packages you will have something like:
 
 ```
@@ -113,8 +113,8 @@ If you encounter problems with the above steps, please try the following -
 in this order:
 
 - Look at the "If Things Go Wrong" section of the
-<a href="https://github.com/gap-system/gap/blob/master/INSTALL.md">GAP {{site.data.release.version}} Installation Instructions</a>,
-it contains some additional remarks and troubleshooting advices.
+<a href="https://github.com/gap-system/gap/blob/master/INSTALL.md">GAP {{site.data.release.version}} Installation Instructions</a>;
+it contains some additional remarks and troubleshooting advice.
 - Ask on the [GAP Forum]({{ site.baseurl }}/forum/#gap-forum) or on
   [Slack]({{ site.baseurl }}/slack); see
   [Help & Community]({{ site.baseurl }}/contact/) for further options.
@@ -128,7 +128,7 @@ If you installed GAP from the standard distribution and have not manually instal
 updated packages in your GAP distribution (which is no
 longer necessary -- instead we recommend that you
 install them in the
-{% include ref.html label="GAP Root Directories" text="user specific GAP root directory" %})
+{% include ref.html label="GAP Root Directories" text="user-specific GAP root directory" %})
 then you can always upgrade to the latest version of GAP by moving the old version aside
 and downloading and installing the current archives, and this is the approach we recommend
 for most users. Make sure that you update any scripts or links to refer to the new version.
