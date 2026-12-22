@@ -49,6 +49,6 @@ bibliography environment of LaTeX.
       {{site.data.release.date | date: "%Y" }},
       \url{https://www.gap-system.org}.
 
-Instructions on citing GAP and its packages may be also found in the
+Instructions on citing GAP and its packages may also be found in the
 CITATION file in the GAP root directory or displayed in GAP using the
 function {% include ref.html label="Cite" %}.

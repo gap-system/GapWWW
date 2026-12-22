@@ -7,19 +7,19 @@ grand_parent: Learning & Teaching
 
 This is an updated GAP 4 version of a GAP 3 example by [Martin Schönert](https://www.math.rwth-aachen.de/~Martin.Schoenert/), 1993.
 An almost classical permutation group of small degree is examined with some elementary GAP commands.
-The output given here has been produced by GAP 4.16.0, the input is available in form of a plain GAP 4 [input file](rubik.in).
+The output given here has been produced by GAP 4.16.0; the input is available in the form of a plain GAP 4 [input file](rubik.in).
 
 <p style="text-align: right; padding-left: 65%; font-style: italic">
 Ideal Toy Company stated on the package of the original Rubik cube that there
 were more than three billion possible states the cube could attain. It's
-analogous to Mac Donald's proudly announcing that they've sold more than 120
+analogous to McDonald's proudly announcing that they've sold more than 120
 hamburgers.<br />
 <span style="font-style: normal">(J. A. Paulos, Innumeracy)</span>
 </p>
 
 We consider the group of transformations of Rubik's magic cube. If we number the faces of this cube as follows
 
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" width="60%" role="img" aria-labelledby="cube-net-title cube-net-desc">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" width="60%" role="img" aria-labelledby="cube-net-title">
   <title id="cube-net-title">Numbered faces of a Rubik's cube</title>
   <g fill="none" stroke="currentColor" stroke-width="2">
     <path d="M176 24h144v144H176z M32 168h144v144H32z M176 168h144v144H176z M320 168h144v144H320z M464 168h144v144H464z M176 312h144v144H176z"/>
@@ -74,7 +74,7 @@ First we want to know the size of this group.
 gap> Size( cube );
 43252003274489856000
 ```
-Since this is a little bit unhandy, let us factorize this number.
+Since this is a little unwieldy, let us factorize this number.
 ```gap-repl
 gap> Collected( Factors( last ) );
 [ [ 2, 27 ], [ 3, 14 ], [ 5, 3 ], [ 7, 2 ], [ 11, 1 ] ]
@@ -151,7 +151,7 @@ gap> Size( Intersection( cmpl1, Kernel( blockhom1 ) ) );
 gap> ClosureGroup( cmpl1, Kernel( blockhom1 ) ) = cube1;
 true
 ```
-There is even a more elegant way to show that `cmpl1`{:.language-gap-repl .language-mermaid} is a complement.
+There is an even more elegant way to show that `cmpl1`{:.language-gap-repl .language-mermaid} is a complement.
 ```gap-repl
 gap> IsBijective( RestrictedMapping( blockhom1, cmpl1 ) );
 true

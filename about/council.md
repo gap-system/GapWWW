@@ -27,7 +27,7 @@ with any of the Council members if you have information that we can use.
 
 In its former role as editorial board, the GAP Council used to
 coordinate the process by which submitted GAP packages
-were refereed. This process has been abolished by the GAP Council in
+were refereed. This process was abolished by the GAP Council in
 February 2024, since there are other avenues for publishing software
 that did not exist in the past, such as specialist journals for research
 software packages. We still distribute packages with GAP, and encourage all
@@ -45,9 +45,9 @@ The present (June 2025) members of the GAP Council are:
 - Alexander Hulpke, Fort Collins (since July 2001)
 - Chris Jefferson, St Andrews (since April 2020)
 - Olexandr Konovalov, St Andrews (since July 2003)
-- Klaus Lux, Arizona (since June 2025)
 - Steve Linton, St Andrews (since June 1995)
 - Frank Lübeck, Aachen (since July 2001)
+- Klaus Lux, Arizona (since June 2025)
 - James D. Mitchell, St Andrews (since June 2022)
 - Alice Niemeyer, Aachen (since August 2011)
 - Götz Pfeiffer, Galway (since September 2007)

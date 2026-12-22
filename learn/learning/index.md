@@ -23,14 +23,14 @@ nav_order: 1
   about GAP.
 
   Of course everything about GAP is contained in the manuals where it is explained in detail,
-  but since already the main [Reference Manual]({{ site.docsurl }}/doc/ref/chap0_mj.html) is 
-  so extensive we recommend that you look
+  but since the main [Reference Manual]({{ site.docsurl }}/doc/ref/chap0_mj.html) is
+  already so extensive, we recommend that you look
   briefly at its table of contents first, then start to learn
   GAP with some of the basic materials here. If you can,
   start GAP in one computer window and open the written
   material in another, so you can cut and paste and experiment as you go
   along.
-  Later, when you start to run your first own jobs, you may either continue
+  Later, when you start to run your own first jobs, you may either continue
   to use GAP interactively or write programs to be saved and
   then executed. The latter has the advantage that such programs can easily
   be modified and rerun.
@@ -54,12 +54,12 @@ nav_order: 1
 - Some
     [introductory exercises](https://stefan-kohl.github.io/gap-exercises/chap0.html) (html) for new GAP users have been written by
     {% include namelink.html name="Stefan Kohl" %}. There is a downloadable
-  [pdf]( https://stefan-kohl.github.io/gap-exercises/manual.pdf) version as well.
+  [pdf](https://stefan-kohl.github.io/gap-exercises/manual.pdf) version as well.
 - {% include namelink.html name="David Joyner" %}
     is collecting a list of frequently asked questions about 
     [Constructions](https://yetanothermathblog.com/2017/08/09/how-do-i-construct-in-gap/) of various mathematical objects in GAP
     with fully worked out GAP code answering them. This 
-    collection is specially recommended for newcomers to the system . 
+    collection is especially recommended for newcomers to the system.
 - {% include namelink.html name="Alexander Hulpke" %}
     has collected user questions (mostly from the GAP 
     Forum) about mathematical applications of 
@@ -86,7 +86,7 @@ nav_order: 1
   </li> 
 -->
 - {% include namelink.html name="Olexandr Konovalov" %} has
-    written an explanation how to create new objects in GAP using the example
+    written an explanation of how to create new objects in GAP using the example
     of [circle multiplication](https://gap-packages.github.io/circle/doc/chap2_mj.html).
 - [GAP - bardzo krótkie wprowadzenie](https://mat.ug.edu.pl/~rlutowsk/pub/gap-short.pdf)
     (a brief introduction to GAP in Polish) by Rafał Lutowski (University of Gdańsk, Poland).

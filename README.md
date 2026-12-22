@@ -64,9 +64,9 @@ to the webserver, you can try to debug the issue.
 
 ## SSH access to the web servers
 
-The GAP web server is hosted at the RPTU Kaiserslautern-Landau. Primary admin
+The GAP web server is hosted at RPTU Kaiserslautern-Landau. Primary admin
 for this web server is Max Horn <mhorn@rptu.de>. If you
-feel you have need to directly access the server via SSH, contact him.
+feel you need to directly access the server via SSH, contact him.
 
 - SSH hostname: `www-admin13.rz.rptu.de`
 - Login:
@@ -89,14 +89,14 @@ Note that this subdomain is relatively new: the manuals used to be under
 keep working, a `RedirectMatch` rule for the Apache webserver is
 configured via the `.htaccess` file in the `GapWWW` repository.
 
-Additional redirects are configured in a separate `.htaccess` file
+Additional redirects are configured in a separate `.htaccess` file.
 
 The GAP and package manuals themselves are not in this git repository,
 as they are too large. This is why they are only on the server, in the
 directory `/srv/www/www-gap-docs/data/http`. (As a consequence, please
 be extra careful about modifying its content! While we can restore from
-a backup, its far more work than restoring a git clone of the website).
-The content of this directory currently look as follows; note that we
+a backup, it is far more work than restoring a git clone of the website).
+The content of this directory currently looks as follows; note that we
 keep the manuals for each GAP release (however, this is currently not
 advertised or used anywhere):
 

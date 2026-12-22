@@ -1,5 +1,5 @@
 ---
-title: MacOS
+title: macOS
 layout: default_with_title
 parent: Installation
 nav_order: 3
@@ -35,14 +35,14 @@ and entering the command
 
 A window will appear
 asking you whether you would like to install the command line developer
-tools. Confirm this by clicking the “Install” button. After this
-completed, you can verify that it worked by verifying that the directory
+tools. Confirm this by clicking the “Install” button. After this has
+completed, you can verify that it worked by checking that the directory
 `/Library/Developer/CommandLineTools/usr/bin/` exists and contains executables
 such as `clang` and `clang++`.
 
 
-Note that to obtain a fully functional GAP installation you need not only to
-compile the core system, but also some of its packages. To install
+Note that to obtain a fully functional GAP installation you need to
+compile not only the core system, but also some of its packages. To install
 GAP using the source distribution, perform the following steps:
 
 1. Verify that all required tools are installed (see above and also get `gmp` and `readline`).
@@ -78,7 +78,7 @@ Use your package manager (e.g. `brew`, `port` or `fink`) for that.
    compilation (provided sufficiently many libraries, headers and tools are
    available). If something doesn't work on your system, please refer to the
    `README` file provided with the corresponding package.
-1. Adjust some links/scripts/icons etc., to
+1. Adjust some links/scripts/icons etc. to
 make the new version of GAP available to the users of your machine.
 1. Optional: run a few tests.
 

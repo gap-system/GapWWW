@@ -8,8 +8,7 @@ permalink: /logo/
 ## Download & more information
 
 You can download several variants of the logo as well as sources from
-<https://github.com/gap-system/gap-logo>, and also read up on the
-
+<https://github.com/gap-system/gap-logo>.
 
 ## License
 
