@@ -25,11 +25,11 @@ permalink: /install/linux/
 
 
 To install development tools on a Linux system, use your preferred package
-manager (e.g. apt-get or aptitude or Synaptic etc.).
+manager (e.g. apt-get, aptitude or Synaptic).
 You need a working C and C++ development environment on your system as well as GNU `make`.
 
-Note that to obtain a fully functional GAP installation you need not only to
-compile the core system, but also some of its packages. To install
+Note that to obtain a fully functional GAP installation you need to
+compile not only the core system, but also some of its packages. To install
 GAP using the source distribution, perform the following steps:
 
 1. Verify that all required tools are installed. For example, on Ubuntu or Debian do this by calling
@@ -69,15 +69,15 @@ GAP using the source distribution, perform the following steps:
    compilation (provided sufficiently many libraries, headers and tools are
    available). If something doesn't work on your system, please refer to the
    `README` file provided with the corresponding package.
-1. Adjust some links/scripts/icons etc., to make the new version of GAP available to the users of your machine.
+1. Adjust some links/scripts/icons etc. to make the new version of GAP available to the users of your machine.
 1. Optional: run a few tests.
 
 #### Alternatives
 
 {% include namelink.html name="Frank Lübeck" %} offers a
 <a href="https://www.math.rwth-aachen.de/~Frank.Luebeck/GAPrsync/">Linux
-binary distribution</a> via remote syncronization with a reference
+binary distribution</a> via remote synchronization with a reference
 installation which includes all packages and some optimisations.
 
 GAP is available for installation in several package managers. A good overview
-of available GAP packages is available on [this repology project page](https://repology.org/project/gap/versions).
+of these is available on [this Repology project page](https://repology.org/project/gap/versions).

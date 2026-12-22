@@ -11,7 +11,7 @@ permalink: /capabilities/basic
 GAP provides many ways of forming ...
 
  - {% include ref.html label="Lists" text="lists" %} (mutable and
-   [immutable]({{ site.baseurl }}/faq/#immutable)), which also covers
+   [immutable]({{ site.baseurl }}/faq/#immutable)), which also cover
    {% include ref.html label="Sorted Lists and Sets" text="sets" %},
    {% include ref.html label="Row Vectors" text="row vectors" %},
    {% include ref.html label="Matrices" text="matrices" %},

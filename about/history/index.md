@@ -15,7 +15,7 @@ that appeared in the GAP Forum. (For recent developments see the
 [Release history](https://github.com/gap-system/gap/blob/master/CHANGES.md).)
 
 - Preface for
-  [GAP 2.4](preface_2.4.html), the first publically
+  [GAP 2.4](preface_2.4.html), the first publicly
   released version of GAP  (JN, December 1988)
 - Preface for [GAP 3.1](preface_3.1.html)  (JN, March 1991)
 - From the preface for [GAP 3.2](preface_3.2.html)
@@ -55,7 +55,7 @@ enhancing recognition not only of GAP itself but also of
 the whole field of computational group theory.
 
 ### GAP Centres
-In March 2005 the GAP Council and the GAP developers have agreed that status and responsibilities of "GAP Headquarters" should be passed to
+In March 2005 the GAP Council and the GAP developers agreed that the status and responsibilities of "GAP Headquarters" should be passed to
 an equal collaboration of a number of [GAP Centres]({{ site.baseurl}}/centres/), where there is
 permanent staff involvement and an element of collective or organisational commitment, while fully recognising the vital
 contributions of many individuals outside those Centres.

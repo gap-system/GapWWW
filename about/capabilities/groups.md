@@ -12,7 +12,7 @@ Groups can be given in various forms: for example as
 {% include ref.html label="Permutation Groups" text="permutation groups" %} or
 {% include ref.html label="Matrix Groups" text="matrix groups" %} (by generating elements), as
 {% include ref.html label="Finitely Presented Groups" text="finitely presented groups" %} or as
-{% include ref.html label="Pc Groups" text="polycyclicly presented groups" %}.
+{% include ref.html label="Pc Groups" text="polycyclically presented groups" %}.
 GAP knows how to construct a number of well-known groups
 such as symmetric and classical groups and to fetch concrete groups from
 {% include ref.html label="Group Libraries" text="group libraries" %}.
@@ -59,8 +59,7 @@ There are also functions for
 - {% include ref.html label="Group Homomorphisms" text="group homomorphisms" %},
 - {% include ref.html label="Group Actions" text="group actions" %},
 - {% include ref.html label="Group Products" text="group products" %},
-  and
-- [group constructions](https://gap-packages.github.io/grpconst/)
+- [group constructions](https://gap-packages.github.io/grpconst/), and
 - [construction of groups of cube-free order](https://users.monash.edu.au/~heikod/cubefree.html).
 
 Of course the range of applicability of the particular functions depends

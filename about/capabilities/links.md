@@ -6,18 +6,18 @@ layout: default_with_title
 permalink: /capabilities/links
 ---
 
-The world of computational algebra is wide, GAP has been collaborating with various other systems and there are many different ways that GAP interfaces with external systems.
+The world of computational algebra is wide; GAP has been collaborating with various other systems and there are many different ways that GAP interfaces with external systems.
 
 These include:
 
-- An interface to  [PARI/GP](http://pari.math.u-bordeaux.fr/) system 
+- An interface to the [PARI/GP](http://pari.math.u-bordeaux.fr/) system 
   in the [Alnuth](https://gap-packages.github.io/alnuth) package.
 
 - An interface
   [singular](https://gap-packages.github.io/singular/) to the
   [SINGULAR](http://www.singular.uni-kl.de) system for
-  algebraic geometry, allowing to apply the functions of SINGULAR to
-  the objects of GAP, allowing in particular fast
+  algebraic geometry, allowing one to apply the functions of SINGULAR to
+  the objects of GAP, and providing in particular fast
   computation of
   Groebner bases, computation of gcd and factorization of multivariate
   polynomials, as well as computation of invariant rings of finite
@@ -36,7 +36,7 @@ These include:
   Using it, GAP can communicate locally or remotely with any other 
   OpenMath-enabled SCSCP-compliant application which may be not only another computer algebra 
   system but also another instance of the GAP system or even, for example, an external 
-  Java or C/C++ application that uses SCSCP API. 
+  Java or C/C++ application that uses the SCSCP API. 
 
 - An interface
   [DISCRETA - GAP](http://www.mathe2.uni-bayreuth.de/discreta/GAP/discreta_gap.html) to the program 
@@ -50,8 +50,8 @@ These include:
   algebraic, geometric and combinatorial problems on linear spaces
   in the [4ti2Interface](https://homalg-project.github.io/pkg/4ti2Interface) package.
 
-- The [PolymakeInterface](https://gap-packages.github.io/polymaking/) package
-  provides a link to the callable library of the
+- The [polymaking](https://gap-packages.github.io/polymaking/) package
+  provides an interface to the
   [polymake](http://www.polymake.org/) system.
 
 <!--

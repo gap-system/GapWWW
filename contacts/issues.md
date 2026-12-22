@@ -8,16 +8,16 @@ nav_order: 1
 
 While we try to check the GAP system as rigorously as we can, such a
 large system will inevitably contain bugs. We regularly issue bugfixes
-and welcome bug reports. However since GAP is available free and the GAP
+and welcome bug reports. However, since GAP is available free of charge and the GAP
 authors work on the system as part of their research, we would like to
 ask you to make sure that the problem really is a bug before reporting
 it:
 
-If your calculation runs into error, please check:
+If your calculation runs into an error, please check:
 
 -   Do you have the most recent version of GAP installed?
--   If want to check if the bug that you are encountering may have been
-    fixed already recently, have a look at the
+-   Has the bug that you are encountering already been fixed
+    recently? To check, have a look at the
     [Release history](https://github.com/gap-system/gap/blob/master/CHANGES.md).
 -   What does the error message you get tell you? The error message
     might say that GAP ran out of memory or ('*No method found*') that
@@ -29,7 +29,7 @@ When reporting the error, please state:
 -   What version of GAP and what computer you are using and possibly
     what compiler you used in installing GAP (some of this information
     will be contained in the banner you see when starting up GAP).
--   What is your input. (Please also include the definitions of your
+-   What is your input? (Please also include the definitions of your
     objects so that we can redo the calculation.)
 -   What output do you get?
 
@@ -55,4 +55,4 @@ Alternatively, you may send them to <support@gap-system.org>, which is read
 by the [GAP Support Group]({{ site.baseurl }}/forum/#gap-support). When using
 email, please don't attach any log files, suggested patches etc.
 because this mailing list blocks attachments - put all the text into the
-body of email instead.
+body of the email instead.

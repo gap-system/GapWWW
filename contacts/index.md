@@ -58,7 +58,7 @@ The [Group-Pub-Forum][gpf] is a mailing list for questions on the theory of
 groups and related structures, run by the University of Bath. To join, email
 the address given on its page with your name and affiliation.
 
-[Math Stack Exchange][mathse] and, for research-level questions,
+[Mathematics Stack Exchange][mathse] and, for research-level questions,
 [MathOverflow][mo] accept mathematical questions that involve GAP, but not
 questions that are only about how to use GAP.
 

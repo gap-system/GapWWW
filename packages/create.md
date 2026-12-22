@@ -173,7 +173,7 @@ With GAPDoc, you write
 DeclareGlobalFunction( "ListDirectory" );
 ```
 
-and include it into the manual with `<#Include Label="ListDirectory">`. With
+and include it in the manual with `<#Include Label="ListDirectory">`. With
 AutoDoc, the same reads
 
 ```gap

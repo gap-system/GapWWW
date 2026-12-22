@@ -5,7 +5,7 @@ parent: About
 permalink: /centres/
 ---
 
-In March 2005 the GAP Council and the GAP developers have agreed that
+In March 2005 the GAP Council and the GAP developers agreed that the
 status and responsibilities of "GAP Headquarters" should be passed to
 an equal collaboration of a number of "GAP Centres", where there is
 permanent staff involvement and an element of collective or
@@ -41,13 +41,13 @@ support email address <support@gap-system.org>.
 ### User Support
 
 - Ensuring the provision of email support; responding to reports of
-  installation problems, requests for guidance in how to apply GAP to
+  installation problems, requests for guidance on how to apply GAP to
   a problem, feedback from users, bug reports, usage reports and
   installation reports.
 - Ensuring bugs are fixed and releasing bugfixes.
 - Running the website, providing servers, maintaining the material,
   developing new material.
-- Guiding users to appropriate third party GAP related material.
+- Guiding users to appropriate third-party GAP-related material.
 - Providing specialised support for more advanced users, such as help
   with project planning, feasibility studies and package development
   and access to development versions of GAP.
@@ -83,7 +83,7 @@ support email address <support@gap-system.org>.
 
 - Ensuring adequate communication between ourselves, other developers,
   the GAP Council, and the actual and potential user communities.
-- Specifically liaising with GAP Council in its role as editorial
+- Specifically liaising with the GAP Council in its role as editorial
   board for packages, which we fully support.
 
 ### Evolution

@@ -90,7 +90,7 @@ function format(d) {
             }
             resString += `</li>`;
         }
-        resString += `<ul></dd>`;
+        resString += `</ul></dd>`;
     }
 
     resString += `</dl>`;
@@ -134,7 +134,7 @@ function auto_search($dt){
     // See if a search string is set in the URL hash, if so, execute a DT search
     var search_str = window.location.hash.substring(1);
  
-    // Filter on load if theres anything in the hash
+    // Filter on load if there is anything in the hash
     if(search_str) {
         $api.search( search_str ).draw();
     }
@@ -155,7 +155,7 @@ $(function(){
         "ajax" : {
             "url": "../assets/package-infos.json",
             "dataSrc": function(dictData){
-              // as the json file is a dict for every package it is necessary it put all values into an array for Datatables to understand it
+              // as the json file is a dict for every package it is necessary to put all values into an array for Datatables to understand it
                 var arr = [];
                 for(var key in dictData){
                     arr.push(dictData[key]);

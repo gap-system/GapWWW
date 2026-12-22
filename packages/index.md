@@ -9,7 +9,7 @@ permalink: /packages/
 <!-- load datatables -->
 <script src="{{ site.baseurl }}/assets/js/datatables.min.js?version=1"></script>
 
-<script type="module" src="{{ site.baseurl }}/assets/js/loadPackageTable.js?version=6"></script>
+<script type="module" src="{{ site.baseurl }}/assets/js/loadPackageTable.js?version=7"></script>
 
 <!-- List of deposited packages -->
 There are {{ site.data.package-infos | size }} packages that are shipped with GAP {{site.data.release.version}}.
@@ -34,5 +34,5 @@ Note that newer versions might be available on the package websites.
 | | Name | Version | Date | | Subtitle |
 {: id="packageList" class="display package-list" style="display:none"}
 
-The table above is generated using the open source software [Datatables](https://datatables.net/).
+The table above is generated using the open source software [DataTables](https://datatables.net/).
 It requires JavaScript to enable all features and make all data available.
