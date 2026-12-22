@@ -12,7 +12,7 @@ It follows from the well known theorems on the algorithmic unsolvability
 of the word problem and related problems that there are no deterministic
 methods to answer most questions about the structure of finitely
 presented groups. For these essentially two approaches are possible:
-On the one hand trial-and-error methods such as the Todd-Coxeter and
+On one hand trial-and-error methods such as the Todd-Coxeter and
 Knuth-Bendix methods; on the other hand methods to find certain factor
 groups of described structure, most of which are based on the idea of
 'collection'. For theoretical background of the implemented methods see
