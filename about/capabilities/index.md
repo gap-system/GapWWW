@@ -65,4 +65,4 @@ and the data libraries.
   - [Words, Rewriting, and Automata](words.html),
   - [Further Capabilities](further.html),
   - [Links to Other Systems](links.html),
-  - [Data Libraries]({{ '/capabilities/datalib' | relative_url }}).
+  - [Data Libraries](datalib.html).
